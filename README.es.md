@@ -1,12 +1,12 @@
 <p align="center"><img src="assets/arkeno-banner.svg" width="100%" alt="Arkeno Projects — Data, Excel and web development"></p>
 
 <h1 align="center">ARKENO PROJECTS</h1>
-<p align="center"><strong>Herramientas digitales que simplifican el trabajo.</strong><br>Iniciativa independiente con base en España. Proyectos de datos, Excel y desarrollo web en remoto, con entregables definidos y precio cerrado.</p>
-<p align="center"><a href="README.md">English</a> &nbsp;·&nbsp; <a href="mailto:arkenoproyectos@gmail.com">Contacto profesional</a></p>
+<p align="center"><strong>Datos, Excel y desarrollo web.</strong><br>Iniciativa independiente con base en España. Proyectos de datos, Excel y desarrollo web en remoto, con entregables definidos y precio cerrado.</p>
+<p align="center"><a href="https://arkeno-projects.github.io/arkeno-projects/">Portfolio web</a> &nbsp;·&nbsp; <a href="README.md">English</a> &nbsp;·&nbsp; <a href="mailto:arkenoproyectos@gmail.com">Contacto profesional</a></p>
 
 ## Portfolio seleccionado
 
-Cuatro proyectos propios de demostración, con datos ficticios. Pulsa en cada ficha para ver sus características y capturas.
+Cuatro proyectos propios con datos ficticios. Cada ficha incluye capturas y explica qué hace el ejemplo.
 
 <table>
 <tr><td width="50%" valign="top"><a href="projects/dataflow-pro.md"><img src="docs/galeria/dataflow-01.avif" alt="DataFlow Pro — Resumen de archivos, incidencias y estadísticas" width="352"></a><br><strong><a href="projects/dataflow-pro.md">DataFlow Pro</a></strong><br><sub>DATOS · APLICACIÓN WEB</sub><br>Importación, consolidación y revisión de CSV/TSV en el navegador. Un ejemplo de cómo convertir datos dispersos en un archivo utilizable.</td><td width="50%" valign="top"><a href="projects/business-manager.md"><img src="docs/galeria/inventory-01.avif" alt="Business Manager — Resumen de inventario y compras" width="352"></a><br><strong><a href="projects/business-manager.md">Business Manager</a></strong><br><sub>EXCEL · INVENTARIO</sub><br>Libro Excel para organizar productos, movimientos, proveedores y pedidos de compra en un flujo operativo claro.</td></tr>

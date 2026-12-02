@@ -1,12 +1,12 @@
 <p align="center"><img src="assets/arkeno-banner.svg" width="100%" alt="Arkeno Projects — Data, Excel and web development"></p>
 
 <h1 align="center">ARKENO PROJECTS</h1>
-<p align="center"><strong>Digital tools that simplify work.</strong><br>Independent initiative based in Spain. Remote data, Excel and web development projects with clearly defined deliverables and fixed pricing.</p>
-<p align="center"><a href="README.es.md">Español</a> &nbsp;·&nbsp; <a href="mailto:arkenoproyectos@gmail.com">Professional contact</a></p>
+<p align="center"><strong>Data, Excel and web development.</strong><br>Independent initiative based in Spain. Remote data, Excel and web development projects with clearly defined deliverables and fixed pricing.</p>
+<p align="center"><a href="https://arkeno-projects.github.io/arkeno-projects/en.html">Web portfolio</a> &nbsp;·&nbsp; <a href="README.es.md">Español</a> &nbsp;·&nbsp; <a href="mailto:arkenoproyectos@gmail.com">Professional contact</a></p>
 
 ## Selected portfolio
 
-Four independent demonstration projects using fictional data. Open each case study to explore the features and screenshots.
+Four personal projects using fictional data. Each case study includes screenshots and explains what the example does.
 
 <table>
 <tr><td width="50%" valign="top"><a href="projects/dataflow-pro.md"><img src="docs/galeria/dataflow-01.avif" alt="DataFlow Pro — Files, issues and summary statistics" width="352"></a><br><strong><a href="projects/dataflow-pro.md">DataFlow Pro</a></strong><br><sub>DATA · BROWSER TOOL</sub><br>Import, consolidate and review CSV/TSV files in the browser. A demonstration of turning fragmented data into a usable file.</td><td width="50%" valign="top"><a href="projects/business-manager.md"><img src="docs/galeria/inventory-01.avif" alt="Business Manager — Inventory and purchasing overview" width="352"></a><br><strong><a href="projects/business-manager.md">Business Manager</a></strong><br><sub>EXCEL · INVENTORY</sub><br>An Excel workbook for organizing products, stock movements, suppliers and purchase orders into a clear operational workflow.</td></tr>
