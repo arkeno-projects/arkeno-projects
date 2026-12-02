@@ -1,38 +1,35 @@
-# ARKENO PROJECTS
+<p align="center"><img src="assets/arkeno-banner.svg" width="100%" alt="Arkeno Projects — Data, Excel and web development"></p>
 
-**Herramientas digitales prácticas para pequeños negocios.**  
-Automatización de datos · Soluciones Excel · Desarrollo web
+<h1 align="center">ARKENO PROJECTS</h1>
+<p align="center"><strong>Herramientas digitales que simplifican el trabajo.</strong><br>Iniciativa independiente con base en España. Proyectos de datos, Excel y desarrollo web en remoto, con entregables definidos y precio cerrado.</p>
+<p align="center"><a href="README.md">English</a> &nbsp;·&nbsp; <a href="mailto:arkenoproyectos@gmail.com">Contacto profesional</a></p>
 
-[English](README.md) · [Contactar](mailto:arkenoproyectos@gmail.com)
+## Portfolio seleccionado
 
-Soy Ennio, responsable de Arkeno Projects, un proyecto independiente con base en España. Trabajo en remoto con entregables definidos y precio cerrado acordado antes de empezar.
+Cuatro proyectos propios de demostración, con datos ficticios. Pulsa en cada ficha para ver sus características y capturas.
 
-## Portfolio
+<table>
+<tr><td width="50%" valign="top"><a href="projects/dataflow-pro.md"><img src="docs/galeria/dataflow-01.avif" alt="DataFlow Pro — Resumen de archivos, incidencias y estadísticas" width="352"></a><br><strong><a href="projects/dataflow-pro.md">DataFlow Pro</a></strong><br><sub>DATOS · APLICACIÓN WEB</sub><br>Importación, consolidación y revisión de CSV/TSV en el navegador. Un ejemplo de cómo convertir datos dispersos en un archivo utilizable.</td><td width="50%" valign="top"><a href="projects/business-manager.md"><img src="docs/galeria/inventory-01.avif" alt="Business Manager — Resumen de inventario y compras" width="352"></a><br><strong><a href="projects/business-manager.md">Business Manager</a></strong><br><sub>EXCEL · INVENTARIO</sub><br>Libro Excel para organizar productos, movimientos, proveedores y pedidos de compra en un flujo operativo claro.</td></tr>
+<tr><td width="50%" valign="top"><a href="projects/business-dashboard.md"><img src="docs/galeria/dashboard-01.avif" alt="Business Dashboard — Panel de ventas" width="352"></a><br><strong><a href="projects/business-dashboard.md">Business Dashboard</a></strong><br><sub>EXCEL · ANALÍTICA</sub><br>Paneles Excel de ventas y beneficio bruto, con gráficos, métricas calculadas y filtros por región y trimestre.</td><td width="50%" valign="top"><a href="projects/casa-salvia.md"><img src="docs/galeria/salvia-01.avif" alt="Casa Salvia — Página principal del restaurante conceptual" width="352"></a><br><strong><a href="projects/casa-salvia.md">Casa Salvia</a></strong><br><sub>WEB · DISEÑO RESPONSIVE</sub><br>Concepto de sitio web para un restaurante mediterráneo, con una estética editorial, navegación, carta, galería y formulario de muestra.</td></tr>
+</table>
 
-| Proyecto | Qué demuestra |
+## Áreas de trabajo
+
+| Área | Entregables posibles |
 | --- | --- |
-| [DataFlow Pro](projects/dataflow-pro.md) | Consolidación CSV/TSV, duplicados, validación y exportación CSV |
-| [Business Manager](projects/business-manager.md) | Inventario, compras, proveedores y alertas de reposición en Excel |
-| [Business Dashboard](projects/business-dashboard.md) | Paneles de ventas y beneficio bruto, filtros y métricas en Excel |
-| [Casa Salvia](projects/casa-salvia.md) | Concepto web de restaurante, carta, galería y formulario de demostración |
+| Datos | Consolidación CSV/TSV, revisión de duplicados, informes de calidad y exportaciones |
+| Excel | Inventario, compras, paneles, fórmulas e informes |
+| Web | Páginas adaptables y pequeñas aplicaciones de navegador |
 
-Son proyectos independientes de demostración, no encargos de clientes reales.
+## Método de trabajo
 
-## Servicios
+Alcance definido → precio cerrado y plazo acordados → desarrollo y verificación → entrega documentada. Utilizo herramientas de programación asistida cuando corresponde y está permitido.
 
-- Preparación, limpieza y consolidación de datos.
-- Plantillas, informes, inventarios y paneles personalizados en Excel.
-- Landing pages, webs adaptables y pequeñas aplicaciones de navegador.
-- Automatización de tareas acotadas con entradas y resultados definidos.
-
-## Cómo trabajo
-
-1. Entender el problema y el resultado esperado.
-2. Acordar alcance, criterios de aceptación, precio cerrado, plazo y revisiones.
-3. Desarrollar y comprobar el entregable; utilizar herramientas de IA cuando sea apropiado y esté permitido.
-4. Entregar los archivos acordados y sus instrucciones de uso.
+**Tecnologías:** Microsoft Excel · CSV/TSV · HTML · CSS · JavaScript · Git/GitHub
 
 **Contacto:** [arkenoproyectos@gmail.com](mailto:arkenoproyectos@gmail.com)  
-Colaboraciones remotas por proyecto. Correspondencia en español e inglés.
+Colaboraciones remotas · Correspondencia en español e inglés
 
-El código fuente y los archivos Excel editables no se publican en este portfolio.
+---
+
+<sub>Iniciativa independiente. Ejemplos de demostración; no clientes reales ni métricas comerciales acreditadas. Los proyectos fuente y archivos Excel editables se mantienen privados.</sub>

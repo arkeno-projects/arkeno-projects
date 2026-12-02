@@ -1,52 +1,35 @@
-<p align="center">
-  <img src="assets/arkeno-banner.svg" alt="Arkeno Projects — Digital tools that simplify work" width="100%">
-</p>
+<p align="center"><img src="assets/arkeno-banner.svg" width="100%" alt="Arkeno Projects — Data, Excel and web development"></p>
 
 <h1 align="center">ARKENO PROJECTS</h1>
-<p align="center"><strong>Data automation · Excel solutions · Web development</strong><br>
-Independent projects · Fixed-price assignments · Based in Spain</p>
-<p align="center"><a href="README.es.md">Español</a> &nbsp;·&nbsp; <a href="mailto:arkenoproyectos@gmail.com">Discuss a project</a></p>
+<p align="center"><strong>Digital tools that simplify work.</strong><br>Independent initiative based in Spain. Remote data, Excel and web development projects with clearly defined deliverables and fixed pricing.</p>
+<p align="center"><a href="README.es.md">Español</a> &nbsp;·&nbsp; <a href="mailto:arkenoproyectos@gmail.com">Professional contact</a></p>
 
----
+## Selected portfolio
 
-I build practical digital tools designed to make everyday business tasks easier: clean data, track inventory, understand sales and present services online. I work remotely on clearly defined deliverables, with scope, price and timeline agreed before development.
+Four independent demonstration projects using fictional data. Open each case study to explore the features and screenshots.
 
-## Selected work
+<table>
+<tr><td width="50%" valign="top"><a href="projects/dataflow-pro.md"><img src="docs/galeria/dataflow-01.avif" alt="DataFlow Pro — Files, issues and summary statistics" width="352"></a><br><strong><a href="projects/dataflow-pro.md">DataFlow Pro</a></strong><br><sub>DATA · BROWSER TOOL</sub><br>Import, consolidate and review CSV/TSV files in the browser. A demonstration of turning fragmented data into a usable file.</td><td width="50%" valign="top"><a href="projects/business-manager.md"><img src="docs/galeria/inventory-01.avif" alt="Business Manager — Inventory and purchasing overview" width="352"></a><br><strong><a href="projects/business-manager.md">Business Manager</a></strong><br><sub>EXCEL · INVENTORY</sub><br>An Excel workbook for organizing products, stock movements, suppliers and purchase orders into a clear operational workflow.</td></tr>
+<tr><td width="50%" valign="top"><a href="projects/business-dashboard.md"><img src="docs/galeria/dashboard-01.avif" alt="Business Dashboard — Sales dashboard" width="352"></a><br><strong><a href="projects/business-dashboard.md">Business Dashboard</a></strong><br><sub>EXCEL · ANALYTICS</sub><br>Excel dashboards for sales and gross profit, with charts, calculated metrics and region and quarter filters.</td><td width="50%" valign="top"><a href="projects/casa-salvia.md"><img src="docs/galeria/salvia-01.avif" alt="Casa Salvia — Concept restaurant homepage" width="352"></a><br><strong><a href="projects/casa-salvia.md">Casa Salvia</a></strong><br><sub>WEB · RESPONSIVE DESIGN</sub><br>A Mediterranean restaurant website concept with editorial styling, navigation, menu, gallery and a sample reservation form.</td></tr>
+</table>
 
-Four independent demonstration projects. Each illustrates a business workflow using fictional or sample data; none is presented as commissioned client work.
-
-| Project | What it demonstrates |
-| :--- | :--- |
-| **[DataFlow Pro](projects/dataflow-pro.md)** | Browser-based CSV/TSV consolidation, duplicate review, data validation and CSV export |
-| **[Business Manager](projects/business-manager.md)** | Excel inventory, stock movements, supplier records, purchase orders and reorder indicators |
-| **[Business Dashboard](projects/business-dashboard.md)** | Excel sales reporting, gross-profit metrics, transaction data and filtered dashboards |
-| **[Casa Salvia](projects/casa-salvia.md)** | Restaurant website concept with responsive design, menu, gallery and a demonstration reservation form |
-
-## Services
+## Areas of focus
 
 | Area | Example deliverables |
-| :--- | :--- |
-| Data preparation | Cleaned datasets, consolidated CSV files, duplicate and validation reports |
-| Excel solutions | Custom workbooks, inventory trackers, operational dashboards, formulas and reporting templates |
-| Web development | Responsive landing pages, small business websites and browser-based tools |
-| Workflow improvements | Defined, repeatable processes with clear inputs and expected outputs |
+| --- | --- |
+| Data | CSV/TSV consolidation, duplicate review, quality reports and exports |
+| Excel | Inventory, purchasing, dashboards, formulas and reporting |
+| Web | Responsive websites and small browser-based applications |
+
+## Working approach
+
+Defined scope → agreed fixed price and timeline → development and verification → documented delivery. I use AI-assisted development tools where appropriate and permitted.
 
 **Tools:** Microsoft Excel · CSV/TSV · HTML · CSS · JavaScript · Git/GitHub
 
-## A clear approach to delivery
-
-1. **Understand:** identify the problem, required inputs and desired outcome.
-2. **Agree:** define the deliverable, acceptance criteria, fixed price, revision scope and delivery date.
-3. **Build and verify:** develop against the agreed requirements, use AI-assisted tools where appropriate and permitted, and check the result against examples.
-4. **Deliver:** provide the agreed files and practical usage instructions.
-
-## Let's discuss your project
-
-If you have a spreadsheet that needs improvement, a repetitive data task or a website to build, describe the result you need. A sample or anonymized example is particularly useful.
-
 **Contact:** [arkenoproyectos@gmail.com](mailto:arkenoproyectos@gmail.com)  
-**Availability:** remote, project-based collaboration · Spanish and English correspondence
+Remote collaboration · Spanish and English correspondence
 
 ---
 
-<sub>Arkeno Projects is an independent initiative. The portfolio contains demonstration material, not client endorsements. Source code and editable workbooks are kept private.</sub>
+<sub>Independent initiative. Demonstration examples, not real client engagements or verified commercial results. Original project source code and editable Excel workbooks remain private.</sub>

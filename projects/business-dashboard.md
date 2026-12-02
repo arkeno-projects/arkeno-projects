@@ -6,6 +6,20 @@
 
 Independent Excel demonstration including Sales Dashboard, Profit Dashboard, Transactions, Analysis and Start Here. Formula-driven metrics, editable transaction data and region/quarter selectors support reporting views.
 
+## Gallery / Galería
+
+<figure><a href="../docs/galeria/dashboard-01.avif"><img src="../docs/galeria/dashboard-01.avif" alt="Business Dashboard — Sales dashboard" width="352"></a></figure>
+
+Sales dashboard / Panel de ventas
+
+<figure><a href="../docs/galeria/dashboard-02.avif"><img src="../docs/galeria/dashboard-02.avif" alt="Business Dashboard — Gross-profit dashboard" width="352"></a></figure>
+
+Gross-profit dashboard / Panel de beneficio bruto
+
+<figure><a href="../docs/galeria/dashboard-03.avif"><img src="../docs/galeria/dashboard-03.avif" alt="Business Dashboard — Editable transactions and KPIs" width="352"></a></figure>
+
+Editable transactions and KPIs / Transacciones editables y KPIs
+
 ## Deliverables this example illustrates
 
 - Transaction-based KPI dashboards.
